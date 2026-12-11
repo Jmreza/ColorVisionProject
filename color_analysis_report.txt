@@ -1,0 +1,32 @@
+========================================
+Color Analysis Report for User: Josh
+========================================
+RGB/HEX Results: 
+1. Cyan (116 223 224)
+2. Red (231 12 159)
+3. Red (255 0 0)
+4. Green (0 255 0)
+5. Blue (0 0 255)
+6. White (255 255 255)
+7. Black (0 0 0)
+8. Yellow (255 255 0)
+9. Cyan (0 255 255)
+10. Magenta (255 0 255)
+11. Red (255 165 0)
+12. Magenta (128 0 128)
+13. Pastel Pink (255 192 203)
+14. Grey (128 128 128)
+15. Red (165 42 42)
+16. Blue (0 0 128)
+17. Cyan (0 128 128)
+18. Yellow (128 128 0)
+19. Red (128 0 0)
+20. Blue (75 0 130)
+21. Red (255 127 80)
+22. Cyan (64 224 208)
+========================================
+RGB & HEX Comparison Results: 
+1. Comparison: [Red] vs. [Green] || [223 102 19] vs. [12 217 148] 
+   - Contrast: Low Contrast WARNING (Similar brightness, hard to tell apart if hues blend)
+   - CVD Risk: HIGH RISK (Protanopia/Deuteranopia) — Red, Green, and Orange often blend into muddy yellow/brown.
+========================================
